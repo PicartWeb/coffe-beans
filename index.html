@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Another Coffee | Premium Coffee Website</title>
+   <link rel="icon" type="image/png" href="picartwebzi.png">
+   <link rel="apple-touch-icon" href="picartwebzi.png">
+
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+   <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+   <div class="scroll-progress" aria-hidden="true"></div>
+
+   <header class="header">
+      <a href="#home" class="logo" aria-label="Another Coffee home">Another <span>Coffee</span></a>
+
+      <nav class="navbar" aria-label="Primary navigation">
+         <a href="#home">Home</a>
+         <a href="#about">Coffee</a>
+         <a href="#services">Menu</a>
+         <a href="#projects">Products</a>
+         <a href="#pricing">Shop</a>
+         <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="language-switcher" aria-label="Language switcher">
+         <button type="button" class="lang-btn" data-lang="de">DE</button>
+         <button type="button" class="lang-btn active" data-lang="en">EN</button>
+      </div>
+
+      <div class="icons" aria-label="Header actions">
+         <button type="button" id="menu-btn" class="fas fa-bars" aria-label="Open navigation"></button>
+         <button type="button" id="info-btn" class="fas fa-info-circle" aria-label="Open contact information"></button>
+         <button type="button" id="search-btn" class="fas fa-search" aria-label="Open search"></button>
+         <button type="button" id="login-btn" class="fas fa-user" aria-label="Jump to contact"></button>
+      </div>
+
+      <form action="" class="search-form" role="search">
+         <input type="search" name="search" placeholder="Search..." id="search-box">
+         <label for="search-box" class="fas fa-search"></label>
+      </form>
+   </header>
+
+   <aside class="contact-info" aria-label="Contact information">
+      <button type="button" id="close-contact-info" class="fas fa-times" aria-label="Close contact information"></button>
+      <div class="info">
+         <i class="fas fa-phone" aria-hidden="true"></i>
+         <h3>Phone</h3>
+         <p>+41 44 119 80 04</p>
+      </div>
+      <div class="info">
+         <i class="fas fa-envelope" aria-hidden="true"></i>
+         <h3>E-Mail</h3>
+         <p>hello@anothercoffee.ch</p>
+      </div>
+      <div class="info">
+         <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+         <h3>Address</h3>
+         <p>Feldstrasse 119, 8004 Zurich, Switzerland</p>
+      </div>
+      <div class="share">
+         <a href="#" class="fab fa-facebook-f" aria-label="Facebook"></a>
+         <a href="#" class="fab fa-instagram" aria-label="Instagram"></a>
+         <a href="#" class="fab fa-linkedin" aria-label="LinkedIn"></a>
+      </div>
+   </aside>
+
+   <main>
+      <section class="home hero panel" id="home">
+         <div class="hero-bg parallax-bg" aria-hidden="true"></div>
+         <div class="hero-shade" aria-hidden="true"></div>
+         <p class="eyebrow reveal">Think coffee. Think another.</p>
+         <h1 class="hero-title kinetic-title">Another<br>Coffee.</h1>
+         <div class="hero-copy reveal">
+            <p>Another espresso. Another filter. Another way to start the day.</p>
+            <div class="hero-actions">
+               <button type="button" class="btn" data-open-menu="all">View full menu</button>
+               <a href="#contact" class="btn ghost">Visit us</a>
+            </div>
+         </div>
+         <div class="hero-orbit float-media" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=85" alt="">
+         </div>
+         <span class="scroll-cue">Scroll</span>
+      </section>
+
+      <section class="about panel sticky-story" id="about">
+         <div class="section-media parallax-bg" aria-hidden="true"></div>
+         <div class="sticky-copy reveal">
+            <p class="eyebrow">Not another workspace.</p>
+            <h2 class="heading kinetic-title">For pause.<br>For presence.</h2>
+            <p>Dark roasted espresso, quiet corners, slow conversations and a menu made for people who care how a day begins.</p>
+         </div>
+         <div class="story-list">
+            <article class="story-card reveal">
+               <span>01</span>
+               <h3>Precision coffee</h3>
+               <p>Seasonal beans, dialed-in extraction and milk texture with a clean, sweet finish.</p>
+            </article>
+            <article class="story-card reveal">
+               <span>02</span>
+               <h3>Cafe ritual</h3>
+               <p>No loud chaos. No empty promises. Just a warm room, strong cups and considered details.</p>
+            </article>
+            <article class="story-card reveal">
+               <span>03</span>
+               <h3>Take it home</h3>
+               <p>Capsules, whole beans and retail products ready for your morning counter.</p>
+            </article>
+         </div>
+      </section>
+
+      <section class="services menu-board panel" id="services">
+         <div class="section-intro reveal">
+            <p class="eyebrow">Coffee menu</p>
+            <h2 class="heading kinetic-title">Hot. Cold.<br>Never ordinary.</h2>
+            <button type="button" class="btn compact" data-open-menu="all">View full menu</button>
+         </div>
+         <div class="menu-grid">
+            <button type="button" class="menu-card reveal tilt-card" data-open-menu="coffee">
+               <img src="https://images.unsplash.com/photo-1521302080334-4bebac2763a6?auto=format&fit=crop&w=700&q=85" alt="Espresso cup">
+               <span>Coffee</span>
+               <h3>Espresso, flat white, iced latte and filter coffee.</h3>
+               <p>From CHF 4.50</p>
+            </button>
+            <button type="button" class="menu-card reveal tilt-card" data-open-menu="desserts">
+               <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=700&q=85" alt="Dessert plate">
+               <span>Desserts</span>
+               <h3>Tiramisu, croissants, cake and cheesecake.</h3>
+               <p>From CHF 3.80</p>
+            </button>
+            <button type="button" class="menu-card reveal tilt-card" data-open-menu="snacks">
+               <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=85" alt="Light cafe food">
+               <span>Snacks</span>
+               <h3>Toast, focaccia, granola and egg plates.</h3>
+               <p>From CHF 9.80</p>
+            </button>
+            <button type="button" class="menu-card reveal tilt-card" data-open-menu="retail">
+               <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=85" alt="Coffee beans">
+               <span>Retail</span>
+               <h3>Beans, capsules and home coffee essentials.</h3>
+               <p>From CHF 7.90</p>
+            </button>
+         </div>
+      </section>
+
+      <section class="projects featured panel" id="projects">
+         <div class="section-intro reveal">
+            <p class="eyebrow">Featured products</p>
+            <h2 class="heading kinetic-title">Retail coffee<br>with gravity.</h2>
+            <button type="button" class="btn compact" data-open-menu="retail">Explore products</button>
+         </div>
+         <div class="product-row">
+            <button type="button" class="product-card reveal float-media" data-product="house-espresso-beans">
+               <img src="https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?auto=format&fit=crop&w=800&q=85" alt="House espresso coffee bag">
+               <span>Whole beans</span>
+               <h3>House Espresso Beans 250g</h3>
+               <p>Dark chocolate, hazelnut and caramel finish.</p>
+               <strong>CHF 14.90</strong>
+            </button>
+            <button type="button" class="product-card reveal float-media" data-product="capsule-box-30">
+               <img src="https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?auto=format&fit=crop&w=800&q=85" alt="Coffee capsule box">
+               <span>Capsules</span>
+               <h3>Capsule Box 30 pcs</h3>
+               <p>Dense crema and a clean bittersweet edge.</p>
+               <strong>CHF 21.90</strong>
+            </button>
+            <button type="button" class="product-card reveal float-media" data-product="one-kg-coffee-bag">
+               <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=85" alt="Large coffee bag and brew tools">
+               <span>Home brew</span>
+               <h3>1kg Coffee Bag</h3>
+               <p>A larger format for serious home rituals.</p>
+               <strong>CHF 34.90</strong>
+            </button>
+         </div>
+      </section>
+
+      <section class="pricing shop-strip panel" id="pricing">
+         <div class="marquee" aria-hidden="true">
+            <span>ANOTHER COFFEE ANOTHER COFFEE ANOTHER COFFEE</span>
+         </div>
+         <div class="shop-content reveal">
+            <p class="eyebrow">Coffee capsules and retail</p>
+            <h2 class="heading kinetic-title">Brew the cafe<br>at home.</h2>
+            <p>Choose a weekly bag, a capsule box or a full home ritual kit. Designed for strong mornings and late-night deadlines.</p>
+            <button type="button" class="btn" data-open-menu="retail">Explore products</button>
+         </div>
+      </section>
+
+      <section class="contact cta panel" id="contact">
+         <div class="cta-map reveal">
+            <iframe class="map" title="Another Coffee location map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d525.5981006738654!2d20.884202890212745!3d41.823305437818654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13515937e4844137%3A0xc1074742993b9127!2sPicart%20Studio!5e0!3m2!1sen!2smk!4v1737150549681!5m2!1sen!2smk" allowfullscreen="" loading="lazy"></iframe>
+         </div>
+         <form action="" class="reveal">
+            <p class="eyebrow">Find another</p>
+            <h2>Visit, contact or shop coffee.</h2>
+            <input type="text" placeholder="Name" class="box">
+            <input type="email" placeholder="Email" class="box">
+            <input type="tel" placeholder="Phone" class="box">
+            <textarea name="message" placeholder="Message" class="box" cols="30" rows="10"></textarea>
+            <button type="submit" class="btn">Send message</button>
+         </form>
+      </section>
+   </main>
+
+   <footer class="footer">
+      <div class="footer-grid">
+         <div>
+            <a href="#home" class="footer-brand">Another <span>Coffee</span></a>
+            <p>Premium coffee, desserts, light food and retail coffee for Zurich mornings and slow evenings.</p>
+         </div>
+         <div>
+            <h3>Visit</h3>
+            <p>Feldstrasse 119<br>8004 Zurich, Switzerland</p>
+            <p>hello@anothercoffee.ch<br>+41 44 119 80 04</p>
+         </div>
+         <div>
+            <h3>Explore</h3>
+            <a href="#services">Menu</a>
+            <a href="#projects">Retail products</a>
+            <a href="#contact">Contact</a>
+         </div>
+         <div>
+            <h3>Social</h3>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">LinkedIn</a>
+         </div>
+      </div>
+      <a class="footer-credit" href="https://picartweb.com/projects" aria-label="Website by Picart Web">
+         <span>Website by Picart Web</span>
+         <img src="picartwebzi.png" width="116" alt="Picart Web">
+      </a>
+   </footer>
+
+   <div class="menu-modal" id="menu-modal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+         <button type="button" class="modal-close" data-close-modal aria-label="Close menu">×</button>
+         <div class="modal-media">
+            <img id="modal-image" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&q=85" alt="Another Coffee full menu">
+         </div>
+         <div class="modal-copy">
+            <p class="eyebrow" id="modal-category">Menu</p>
+            <h2 id="modal-title">Another Coffee Menu</h2>
+            <p id="modal-description">Choose a category to explore the menu.</p>
+            <strong id="modal-price"></strong>
+            <div class="modal-actions">
+               <a href="#contact" class="btn" data-close-modal>Contact / Visit</a>
+               <button type="button" class="btn ghost" data-open-menu="all">View full menu</button>
+            </div>
+            <div class="modal-list" id="modal-list"></div>
+         </div>
+      </section>
+   </div>
+
+   <script src="js/script.js"></script>
+</body>
+
+</html>
